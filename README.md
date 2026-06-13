@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm SubiSoft 👋
 
-<!--
-**SubiSoftPL/SubiSoftPL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **fast, modern websites and mobile apps** for small and medium
+businesses — written from scratch, without WordPress or heavy plugins.
 
-Here are some ideas to get you started:
+🌐 **Web** — Next.js · TypeScript · clean, hand-written code
+📱 **Mobile** — React Native · Expo · one codebase for iOS & Android
+⚡ Built for speed (near-perfect Lighthouse scores) and local SEO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- One-page sites & landing pages for local businesses
+- Full company websites with SEO optimization
+- Cross-platform mobile apps (MVP → App Store & Google Play → maintenance)
+
+### Why work with me
+- 5+ years of experience, 30+ apps shipped
+- You talk directly to the person building your project — no middlemen
+- Clean, transparent pricing · full code ownership · no vendor lock-in
+
+📍 Based in Poland, serving clients nationwide
+🔗 **[subisoft.pl](https://subisoft.pl)** · 📧 kontakt@subisoft.pl
